@@ -10,6 +10,7 @@ requires-python = ">=3.12"
 dependencies = [
     "deepagents>=0.7.43",
     "langchain-anthropic>=1.7.13",
+    "langchain-mcp-adapters>=0.3.2",
     "python-dotenv>=1.2.4",
 ]
 
