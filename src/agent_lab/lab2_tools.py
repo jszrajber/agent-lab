@@ -1,7 +1,6 @@
+from deepagents import create_deep_agent
 from dotenv import load_dotenv
 from langchain_core.tools import tool
-
-from deepagents import create_deep_agent
 
 load_dotenv()
 
