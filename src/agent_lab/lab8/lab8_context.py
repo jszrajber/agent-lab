@@ -13,7 +13,7 @@ report follows them, i.e. whether there was "goal drift" after summarization.
 Data, tools, conversation, measurements and checks are READY.
 Your job: TODO 1-2 (configuration), then the experiments at the bottom.
 
-Run: uv run python src/agent_lab/lab8_context_en.py
+Run: uv run python src/agent_lab/lab8/lab8_context.py
 Cost: ~8 turns on Haiku 5.5, about 1-2 cents.
 """
 

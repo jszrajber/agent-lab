@@ -1,6 +1,6 @@
 """Lab 10: memory with AGENTS.md - an agent that learns about you across threads.
 
-A Python tutor with two memory files on disk (src/agent_lab/lab10_memory/):
+A Python tutor with two memory files on disk (src/agent_lab/lab10/lab10_memory/):
   - team.md    (READY, read-only "team rules" written by this script, the agent must NOT change it)
   - AGENTS.md  (the agent's own memory; the script seeds an empty template, the agent fills it)
 
@@ -14,8 +14,8 @@ After S1 it prints the AGENTS.md diff and compares memory on disk with memory in
 At the end: automatic checks (plain Python, not the model judging itself).
 
 Your job: TODO 1-2. Everything else is ready.
-Run: uv run python src/agent_lab/lab10_memory.py           (keeps AGENTS.md from earlier runs)
-     uv run python src/agent_lab/lab10_memory.py --reset   (starts from the empty template)
+Run: uv run python src/agent_lab/lab10/lab10_memory.py           (keeps AGENTS.md from earlier runs)
+     uv run python src/agent_lab/lab10/lab10_memory.py --reset   (starts from the empty template)
 Cost: Haiku 5.5, ~1-2 cents
 """
 

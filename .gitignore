@@ -2,3 +2,5 @@
 *.db
 *.db-wal
 *.db-shm
+.langgraph_api/
+__pycache__/

@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "helpdesk": "./src/agent_lab/lab12/lab12_agent.py:agent"
+  },
+  "env": ".env"
+}

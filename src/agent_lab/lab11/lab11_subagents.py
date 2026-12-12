@@ -13,8 +13,8 @@ For every model call the script logs WHICH agent made it (coordinator / research
 and its input/output tokens, then prints a table per agent and automatic checks.
 
 Your job: TODO 1-2. Everything else is ready.
-Run: uv run python src/agent_lab/lab11_subagents.py --mode single
-     uv run python src/agent_lab/lab11_subagents.py --mode team
+Run: uv run python src/agent_lab/lab11/lab11_subagents.py --mode single
+     uv run python src/agent_lab/lab11/lab11_subagents.py --mode team
 Cost: Haiku 5.5, ~2-4 cents for both runs
 """
 

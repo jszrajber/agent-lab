@@ -9,7 +9,7 @@ SKILL.md the model read, input tokens per model call, and an automatic check
 of the answer (plain Python, not the model judging itself).
 
 Your job: TODO 1-2. Everything else is ready.
-Run: uv run python src/agent_lab/lab9_skills.py   (Haiku 5.5, ~1 cent)
+Run: uv run python src/agent_lab/lab9/lab9_skills.py   (Haiku 5.5, ~1 cent)
 """
 
 import re
