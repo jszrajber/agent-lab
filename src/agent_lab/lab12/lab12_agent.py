@@ -79,4 +79,10 @@ def issue_refund(order_id: str, amount: float) -> str:
 #   - interrupt_on: issue_refund needs a human, allowed decisions approve and reject
 #   Question to think about: in lab 4 and 5 you passed checkpointer=... Do you need it here?
 #   Experiment AFTER the lab works: add checkpointer=MemorySaver() and restart `langgraph dev`.
-agent = None
+agent = create_deep_agent(
+  model=MODEL,
+  system_prompt=SYSTEM_PROMPT,
+  tools=[lookup_order, issue_refund],
+  context_schema=Ctx,
+  interrupt_on={'issue_refund': {"allowed_decisions": ["approve", "reject"]}}
+)
