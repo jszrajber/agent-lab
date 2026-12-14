@@ -1,7 +1,11 @@
 {
-  "dependencies": ["."],
+  "dependencies": [
+    "."
+  ],
   "graphs": {
-    "helpdesk": "./src/agent_lab/lab12/lab12_agent.py:agent"
+    "helpdesk": "./src/agent_lab/lab12/lab12_agent.py:agent",
+    "sales": "./src/agent_lab/lab13/lab13_agent.py:sales",
+    "researcher": "./src/agent_lab/lab13/lab13_agent.py:researcher"
   },
   "env": ".env"
 }
