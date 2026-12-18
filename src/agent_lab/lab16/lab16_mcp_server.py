@@ -1,6 +1,9 @@
 from mcp.server.fastmcp import FastMCP
 from mcp.server.fastmcp.prompts import base
 from pydantic import Field
+import sys
+
+print("python-facts: start", file=sys.stderr)
 
 mcp = FastMCP("python-facts")
 
